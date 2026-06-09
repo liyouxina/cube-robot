@@ -1,0 +1,10 @@
+{
+    "files.associations": {
+        "stdlib.h": "c",
+        "time.h": "c",
+        "ios": "c",
+        "limits": "c",
+        "algorithm": "c",
+        "stddef.h": "c"
+    }
+}
